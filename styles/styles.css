@@ -7,3 +7,21 @@
 body{
     font-family: "Montserrat", sans-serif;
 }
+header{
+    background-color: #303030;
+    padding: 15px 40px;
+    
+}
+.hero{
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    min-height: 80vh;
+    flex-direction: column;
+    justify-content: end;
+}
+a{
+    font-size: 30px;
+    background-color: #203432;
+}
